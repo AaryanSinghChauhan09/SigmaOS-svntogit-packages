@@ -3,7 +3,7 @@ name = "SigmaOS-svntogit-packages"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS svntogit-packages component (Arch Linux inspired)"
+description = "SigmaOS svntogit-packages component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/svntogit-packages"]
 
 [contract]

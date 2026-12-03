@@ -1,6 +1,6 @@
 # SigmaOS-svntogit-packages
 
-SigmaOS svntogit-packages component (Arch Linux inspired)
+SigmaOS svntogit-packages component (SigmaOS inspired)
 
 - **Category:** Package Management
 - **Engine:** package_manager
