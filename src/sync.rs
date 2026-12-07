@@ -40,11 +40,13 @@ impl SyncPlan {
     pub fn count(&self, kind: &str) -> usize {
         self.changes
             .iter()
-            .filter(|c| match (c, kind) {
-                (FileChange::Added(_), "added") => true,
-                (FileChange::Modified(_), "modified") => true,
-                (FileChange::Deleted(_), "deleted") => true,
-                _ => false,
+            .filter(|c| {
+                matches!(
+                    (c, kind),
+                    (FileChange::Added(_), "added")
+                        | (FileChange::Modified(_), "modified")
+                        | (FileChange::Deleted(_), "deleted")
+                )
             })
             .count()
     }
