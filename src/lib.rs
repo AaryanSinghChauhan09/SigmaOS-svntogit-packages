@@ -26,6 +26,6 @@ pub mod pkgbuild;
 pub mod sync;
 
 pub use error::SvnGitError;
-pub use layout::{PackageEntry, RepoVariant, scan_packages, scan_tree};
-pub use pkgbuild::{PkgbuildInfo, parse_pkgbuild};
-pub use sync::{FileChange, SyncPlan, plan_sync};
+pub use layout::{scan_packages, scan_tree, PackageEntry, RepoVariant};
+pub use pkgbuild::{parse_pkgbuild, PkgbuildInfo};
+pub use sync::{plan_sync, FileChange, SyncPlan};

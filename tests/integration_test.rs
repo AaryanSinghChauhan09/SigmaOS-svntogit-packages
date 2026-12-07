@@ -3,7 +3,7 @@
 use std::path::Path;
 
 use svntogit_packages::{
-    FileChange, PackageEntry, RepoVariant, parse_pkgbuild, plan_sync, scan_packages,
+    parse_pkgbuild, plan_sync, scan_packages, FileChange, PackageEntry, RepoVariant,
 };
 
 fn mkpkg(root: &Path, name: &str, trunk: bool, variants: &[&str]) {
@@ -11,7 +11,11 @@ fn mkpkg(root: &Path, name: &str, trunk: bool, variants: &[&str]) {
     std::fs::create_dir_all(&dir).unwrap();
     if trunk {
         std::fs::create_dir_all(dir.join("trunk")).unwrap();
-        std::fs::write(dir.join("trunk/PKGBUILD"), "pkgname=x\npkgver=1\npkgrel=1\n").unwrap();
+        std::fs::write(
+            dir.join("trunk/PKGBUILD"),
+            "pkgname=x\npkgver=1\npkgrel=1\n",
+        )
+        .unwrap();
     }
     for v in variants {
         let vd = dir.join("repos").join(v);

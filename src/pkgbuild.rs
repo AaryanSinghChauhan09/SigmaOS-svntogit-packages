@@ -70,9 +70,8 @@ pub fn parse_pkgbuild(text: &str) -> Result<PkgbuildInfo, SvnGitError> {
 /// Read and parse `<dir>/PKGBUILD`.
 pub fn parse_pkgbuild_file(dir: &std::path::Path) -> Result<PkgbuildInfo, SvnGitError> {
     let path = dir.join("PKGBUILD");
-    let text = std::fs::read_to_string(&path).map_err(|e| {
-        SvnGitError::PkgbuildParse(path.display().to_string(), e.to_string())
-    })?;
+    let text = std::fs::read_to_string(&path)
+        .map_err(|e| SvnGitError::PkgbuildParse(path.display().to_string(), e.to_string()))?;
     parse_pkgbuild(&text)
 }
 
@@ -87,9 +86,7 @@ fn strip_comment(line: &str) -> &str {
 }
 
 fn unquote(v: &str) -> String {
-    v.trim()
-        .trim_matches(|c| c == '"' || c == '\'')
-        .to_string()
+    v.trim().trim_matches(|c| c == '"' || c == '\'').to_string()
 }
 
 fn first_value(v: &str) -> String {
