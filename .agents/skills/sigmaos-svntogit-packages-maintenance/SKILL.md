@@ -1,6 +1,6 @@
 ---
 name: sigmaos-svntogit-packages-maintenance
-description: Maintain SigmaOS-svntogit-packages (system): SigmaOS svntogit-packages component (SigmaOS inspired)
+description: "Maintain SigmaOS-svntogit-packages (system): SigmaOS svntogit-packages component (SigmaOS inspired)"
 ---
 
 # SigmaOS-svntogit-packages Maintenance & Parity Skill
