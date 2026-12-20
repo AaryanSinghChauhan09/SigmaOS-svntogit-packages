@@ -1,6 +1,6 @@
 # SigmaOS-svntogit-packages
 
-SigmaOS svntogit-packages component (SigmaOS inspired)
+Error types for the svntogit-packages component.
 
 ## Overview
 
