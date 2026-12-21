@@ -4,7 +4,7 @@ Error types for the svntogit-packages component.
 
 ## Overview
 
-`SigmaOS-svntogit-packages` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-svntogit-packages` — Rust implementation of `archlinux/svntogit-packages` (and shared with. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
