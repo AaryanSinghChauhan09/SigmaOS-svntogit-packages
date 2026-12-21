@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS svntogit-packages component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/svntogit-packages` (and shared with
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-svntogit-packages` · Version `0.1.0` · Kind `package_manager` · Category `Package Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
