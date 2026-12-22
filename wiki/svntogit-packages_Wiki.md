@@ -4,7 +4,7 @@ SigmaOS svntogit-packages component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** pkg-tree-scan, svn-git-sync-plan, pkgbuild-parse
+- **Provides:** `pkg-tree-scan`, `svn-git-sync-plan`, `pkgbuild-parse`
 - **Maturity:** Implemented
 - **Language:** rust
 
