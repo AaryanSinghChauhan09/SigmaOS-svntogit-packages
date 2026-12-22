@@ -3,7 +3,7 @@ name = "SigmaOS-svntogit-packages"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS svntogit_packages component"
+description = "svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos"
 
 [lib]
 name = "svntogit_packages"

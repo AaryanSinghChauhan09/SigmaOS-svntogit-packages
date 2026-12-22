@@ -3,7 +3,7 @@ name = "SigmaOS-svntogit-packages"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Rust implementation of `archlinux/svntogit-packages` (and shared with"
+description = "svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos"
 upstream = ["https://github.com/archlinux/svntogit-packages"]
 
 [contract]

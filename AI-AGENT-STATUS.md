@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-svntogit-packages
-- **Description:** Rust implementation of `archlinux/svntogit-packages` (and shared with
+- **Description:** svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos
 - **Implementation:** Rust — 6 source file(s), ~635 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2

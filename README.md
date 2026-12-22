@@ -1,6 +1,6 @@
 # SigmaOS-svntogit-packages
 
-- **Description:** Error types for the svntogit-packages component
+- **Description:** svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~537 non-empty LOC
 - **Tests:** `tests/` present
