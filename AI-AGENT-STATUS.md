@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-svntogit-packages
 - **Description:** svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos
-- **Implementation:** Rust — 6 source file(s), ~635 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 6 source file(s), ~635 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync component description from manifest across doc surfaces (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
