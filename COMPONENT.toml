@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/archlinux/svntogit-packages"]
 
 [contract]
